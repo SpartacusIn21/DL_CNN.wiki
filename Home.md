@@ -7,5 +7,5 @@ Common CNN Implementation
 using tensorflow to implement lenet-5 on MINIST data!
 
 # Refrence 
-### ## [1]THE MNIST DATABASE:http://yann.lecun.com/exdb/mnist/ 
-### ## [2][LeCun et al., 1998]: Gradient-Based Learning Applied to Document Recognition
+[1]THE MNIST DATABASE:http://yann.lecun.com/exdb/mnist/ 
+[2][LeCun et al., 1998]: Gradient-Based Learning Applied to Document Recognition
