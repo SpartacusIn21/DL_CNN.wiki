@@ -4,7 +4,7 @@ Welcome to the DL_CNN wiki!
 Common CNN Implementation
 
 # Lenet-5 
-using tensorflow to implement lenet-5 on MINIST data!
+using tensorflow to implement lenet-5 on MINIST database!
 
 # Refrence 
 [1]THE MNIST DATABASE:http://yann.lecun.com/exdb/mnist/
